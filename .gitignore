@@ -1,0 +1,8 @@
+target/
+*.class
+.env
+config.properties
+.vscode/
+.idea/
+*.log
+credenciales_demo.csv
